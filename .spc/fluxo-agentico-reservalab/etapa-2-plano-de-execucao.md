@@ -4,7 +4,7 @@
 
 ## Arquivos e comportamento proposto
 
-**Regra Vue.** Alterar o item de aprovação na seção de catálogo e reuso de [vue-frontend.md](../../.agentes/rules/vue-frontend.md). No resumo técnico, descrever finalidade, localização, props, eventos e justificativa dos componentes propostos, quando aplicável. A aprovação do resumo cobre os componentes ali descritos. Durante a implementação, consultar o usuário se um componente adicional alterar a experiência ou o escopo aprovado. Nos demais casos, decidir e registrar o ajuste técnico conforme as regras de organização e reuso. Manter a consulta e a atualização do catálogo conforme a regra atual.
+**Regra Vue.** Alterar o item de aprovação na seção de catálogo e reuso de [vue-frontend.md](../../.agents/rules/vue-frontend.md). No resumo técnico, descrever finalidade, localização, props, eventos e justificativa dos componentes propostos, quando aplicável. A aprovação do resumo cobre os componentes ali descritos. Durante a implementação, consultar o usuário se um componente adicional alterar a experiência ou o escopo aprovado. Nos demais casos, decidir e registrar o ajuste técnico conforme as regras de organização e reuso. Manter a consulta e a atualização do catálogo conforme a regra atual.
 
 **Skills.** A proposta inicial reúne oito responsabilidades em cinco skills, com revisão de plano e revisão de código acionáveis em sessões independentes. Usar `.agents/skills/<nome>/SKILL.md` na raiz do projeto. Cada skill terá `name` e `description` em YAML e instruções em português. Criar referências ou scripts somente quando houver uma necessidade concreta. [Documentação de skills no Codex](https://learn.chatgpt.com/docs/build-skills).
 

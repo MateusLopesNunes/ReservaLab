@@ -16,7 +16,7 @@ A visão futura inclui demandas no Trello, uma worktree por demanda, coordenaç�
 - Há cadastro e listagem de equipamentos no backend e no frontend, além do endpoint inicial de status. Existe uma migração inicial para equipamentos. Consulte `README.md` e o código para o estado e os comandos atuais.
 - A porta externa local do PostgreSQL do ReservaLab foi ajustada para 5433 em uma sessão anterior; confira o ambiente antes de usá-la. A porta 5432 já esteve ocupada por outro projeto. Nunca encerre processos ou contêineres de outro projeto para liberar portas; escolha portas livres e isole os serviços iniciados pela tarefa.
 - Há testes Vitest e Vue Test Utils no frontend e Vitest/Supertest no backend, com meta de cobertura de 80%. Na última avaliação, os testes de endpoints usavam repositórios simulados e ainda não havia testes de integração automatizados com PostgreSQL isolado nem E2E configurados. Confirme o estado atual antes de planejá-los.
-- `AGENTS.md` referencia regras em `.agentes/rules/`. Essas regras devem ser lidas antes de alterar o código. Na consulta de 21/11/2026, a pasta ainda não era um repositório Git; confirme antes de planejar worktrees ou PRs. Não presuma que há remoto ou integração GitHub configurados.
+- `AGENTS.md` referencia regras em `.agents/rules/`. Essas regras devem ser lidas antes de alterar o código. Na consulta de 21/11/2026, a pasta ainda não era um repositório Git; confirme antes de planejar worktrees ou PRs. Não presuma que há remoto ou integração GitHub configurados.
 
 ## Referência e adaptação
 
@@ -47,7 +47,7 @@ O estado normal de concluído exige critérios de aceitação verificados, teste
 
 ## Componentes Vue: decisão a aplicar às regras
 
-O usuário aprovou mudar a regra atual de `.agentes/rules/vue-frontend.md`: a aprovação do resumo da TechSpec cobre os componentes descritos nele. Se durante a implementação for necessário um componente adicional, consultar novamente o usuário quando ele alterar a experiência ou o escopo aprovado; componentes adicionais que não alterem esses pontos podem ser decididos autonomamente, respeitando reuso e organização. A regra no arquivo ainda expressa a exigência anterior de aprovação para qualquer componente e precisa ser atualizada quando a implementação do fluxo começar.
+O usuário aprovou mudar a regra atual de `.agents/rules/vue-frontend.md`: a aprovação do resumo da TechSpec cobre os componentes descritos nele. Se durante a implementação for necessário um componente adicional, consultar novamente o usuário quando ele alterar a experiência ou o escopo aprovado; componentes adicionais que não alterem esses pontos podem ser decididos autonomamente, respeitando reuso e organização. A regra no arquivo ainda expressa a exigência anterior de aprovação para qualquer componente e precisa ser atualizada quando a implementação do fluxo começar.
 
 ## Skills e agentes propostos
 
@@ -66,7 +66,7 @@ Responsabilidades de skills a considerar, com nomes e quantidade a refinar duran
 
 Papéis iniciais sugeridos: coordenador, planejamento, implementação, revisão e QA. Começar com poucos papéis, delegar somente quando útil e observar disponibilidade, permissões e mecanismos reais do ambiente. A revisão deve ter contexto e objetivo independentes; outra execução de IA não garante correção.
 
-Antes de implementar skills, consulte as instruções atuais de criação de skills e a documentação do Codex para local, descoberta e configurações válidas. Atenção: as regras existentes estão em `.agentes/rules/`; não presumir que `.agentes` e `.agents` sejam intercambiáveis. Escolher caminhos de skills e configurações de agentes compatíveis com o Codex, preservando as regras existentes e ajustando referências quando necessário.
+Antes de implementar skills, consulte as instruções atuais de criação de skills e a documentação do Codex para local, descoberta e configurações válidas. Padronização posterior: as regras e skills do projeto ficam sob `.agents/`, em `rules/` e `skills/`; mantenha as referências alinhadas a essa estrutura. Escolher caminhos de configurações de agentes compatíveis com o Codex, preservando as regras existentes e ajustando referências quando necessário.
 
 ## Ordem de trabalho autorizada para a próxima conversa
 
